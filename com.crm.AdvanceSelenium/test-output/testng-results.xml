@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[connected to data base successfully]]>
+    </line>
+    <line>
+      <![CDATA[browser lanuched successfully]]>
+    </line>
+    <line>
+      <![CDATA[successfully log in to the vtiger application]]>
+    </line>
+    <line>
+      <![CDATA[successfully logout from the vtiger application]]>
+    </line>
+    <line>
+      <![CDATA[closed browser successfully]]>
+    </line>
+    <line>
+      <![CDATA[successfully disconnected the data base]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-10T09:32:11 IST" name="Default suite" finished-at="2026-03-10T09:32:35 IST" duration-ms="23631">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T09:32:11 IST" name="Default test" finished-at="2026-03-10T09:32:35 IST" duration-ms="23631">
+      <class name="com.crm.AdvanceSelenium.Organization.CreateOrganization">
+        <test-method is-config="true" signature="connectToDataBase()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:11 IST" name="connectToDataBase" finished-at="2026-03-10T09:32:11 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[connected to data base successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectToDataBase -->
+        <test-method is-config="true" signature="lanuchBrowser()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:11 IST" name="lanuchBrowser" finished-at="2026-03-10T09:32:20 IST" duration-ms="8355" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[browser lanuched successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- lanuchBrowser -->
+        <test-method is-config="true" signature="logIntoVtiger()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:20 IST" name="logIntoVtiger" finished-at="2026-03-10T09:32:25 IST" duration-ms="5142" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[successfully log in to the vtiger application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logIntoVtiger -->
+        <test-method signature="createOrganization()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:25 IST" name="createOrganization" finished-at="2026-03-10T09:32:31 IST" duration-ms="6414" status="FAIL">
+          <exception class="org.openqa.selenium.InvalidSelectorException">
+            <message>
+              <![CDATA[Compound class names not permitted
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidSelectorException: Compound class names not permitted
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: driver.version: unknown
+at org.openqa.selenium.By$ByClassName.<init>(By.java:311)
+at org.openqa.selenium.By.className(By.java:101)
+at org.openqa.selenium.support.AbstractFindByBuilder.buildByFromShortFindBy(AbstractFindByBuilder.java:42)
+at org.openqa.selenium.support.FindBy$FindByBuilder.buildIt(FindBy.java:82)
+at org.openqa.selenium.support.FindBy$FindByBuilder.buildIt(FindBy.java:77)
+at org.openqa.selenium.support.pagefactory.Annotations.buildBy(Annotations.java:82)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.<init>(DefaultElementLocator.java:58)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.<init>(DefaultElementLocator.java:46)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocatorFactory.createLocator(DefaultElementLocatorFactory.java:32)
+at org.openqa.selenium.support.pagefactory.DefaultFieldDecorator.decorate(DefaultFieldDecorator.java:55)
+at org.openqa.selenium.support.PageFactory.proxyFields(PageFactory.java:109)
+at org.openqa.selenium.support.PageFactory.initElements(PageFactory.java:101)
+at org.openqa.selenium.support.PageFactory.initElements(PageFactory.java:88)
+at org.openqa.selenium.support.PageFactory.initElements(PageFactory.java:76)
+at com.objectRepository.OrganizationPage.<init>(OrganizationPage.java:58)
+at com.crm.AdvanceSelenium.Organization.CreateOrganization.createOrganization(CreateOrganization.java:27)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:578)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidSelectorException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrganization -->
+        <test-method is-config="true" signature="logoutFromVtiger()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:32 IST" name="logoutFromVtiger" finished-at="2026-03-10T09:32:34 IST" duration-ms="2612" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[successfully logout from the vtiger application]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- logoutFromVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:34 IST" name="closeBrowser" finished-at="2026-03-10T09:32:35 IST" duration-ms="451" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[closed browser successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="disconnectDataBase()[pri:0, instance:com.crm.AdvanceSelenium.Organization.CreateOrganization@4e08711f]" started-at="2026-03-10T09:32:35 IST" name="disconnectDataBase" finished-at="2026-03-10T09:32:35 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[successfully disconnected the data base]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- disconnectDataBase -->
+      </class> <!-- com.crm.AdvanceSelenium.Organization.CreateOrganization -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
